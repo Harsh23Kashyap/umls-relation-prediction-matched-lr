@@ -1,0 +1,124 @@
+{
+ "pairs": [
+  {
+   "name": "light ink on bg",
+   "fg": "#1f1a14",
+   "bg": "#f6f1e7",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on bg",
+   "fg": "#574d42",
+   "bg": "#f6f1e7",
+   "kind": "text"
+  },
+  {
+   "name": "light acc on bg",
+   "fg": "#882200",
+   "bg": "#f6f1e7",
+   "kind": "text"
+  },
+  {
+   "name": "light ctl on bg",
+   "fg": "#2f4458",
+   "bg": "#f6f1e7",
+   "kind": "text"
+  },
+  {
+   "name": "light rule on bg",
+   "fg": "#8a7d6c",
+   "bg": "#f6f1e7",
+   "kind": "ui"
+  },
+  {
+   "name": "light ink on slip",
+   "fg": "#1f1a14",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on slip",
+   "fg": "#574d42",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light acc on slip",
+   "fg": "#882200",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light ctl on slip",
+   "fg": "#2f4458",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light rule on slip",
+   "fg": "#8a7d6c",
+   "bg": "#fffdf8",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on bg",
+   "fg": "#efe7da",
+   "bg": "#1a1612",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on bg",
+   "fg": "#bcb0a0",
+   "bg": "#1a1612",
+   "kind": "text"
+  },
+  {
+   "name": "dark acc on bg",
+   "fg": "#f0906a",
+   "bg": "#1a1612",
+   "kind": "text"
+  },
+  {
+   "name": "dark ctl on bg",
+   "fg": "#a9c0d6",
+   "bg": "#1a1612",
+   "kind": "text"
+  },
+  {
+   "name": "dark rule on bg",
+   "fg": "#7d7163",
+   "bg": "#1a1612",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on slip",
+   "fg": "#efe7da",
+   "bg": "#25201a",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on slip",
+   "fg": "#bcb0a0",
+   "bg": "#25201a",
+   "kind": "text"
+  },
+  {
+   "name": "dark acc on slip",
+   "fg": "#f0906a",
+   "bg": "#25201a",
+   "kind": "text"
+  },
+  {
+   "name": "dark ctl on slip",
+   "fg": "#a9c0d6",
+   "bg": "#25201a",
+   "kind": "text"
+  },
+  {
+   "name": "dark rule on slip",
+   "fg": "#7d7163",
+   "bg": "#25201a",
+   "kind": "ui"
+  }
+ ]
+}

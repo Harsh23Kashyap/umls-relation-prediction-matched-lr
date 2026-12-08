@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/umls-case-card-45.json"
+exit 0
+case card PASS
+

@@ -1,0 +1,10 @@
+{
+ "superseded": [
+  {
+   "record": "main-run-validation.json",
+   "superseded_by": "amendment-1-validation.json",
+   "amendment": "AMENDMENT-1.md",
+   "reason": "The first validation failed 2 of 73 checks: scripts/analyze.py counted 170 discordant queries (60 favour RP) because a float residue of about 1.1e-16 on query 693, an exact tie (ranks 3, 1, 1 vs 1, 1, 3), counted as favouring RP. AMENDMENT-1.md counts on exact rationals: 169 discordant (59 favour RP, 110 favour entity only). Mean difference, CI and verdict rp_worse are unchanged; the amended record passes 73 of 73 checks and rejects 9 of 9 planted corruptions."
+  }
+ ]
+}

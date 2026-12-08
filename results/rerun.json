@@ -1,0 +1,123 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked venv (environment/.venv from uv.lock, no rebuild); PYTHONDONTWRITEBYTECODE=1, python -B, PYTHONPYCACHEPREFIX, XDG_CACHE_HOME and TORCH_HOME pointed at an empty temp directory",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=/tmp/s245cache/pyc XDG_CACHE_HOME=/tmp/s245cache TORCH_HOME=/tmp/s245cache/torch environment/.venv/bin/python -B -c \"import sys; sys.path.insert(0,'scripts'); import run_main; run_main.main(out_name='rerun-clean')\"",
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 environment/.venv/bin/python -B scripts/analyze.py results/rerun-clean",
+  "python3 -B validate/compare_rerun.py results/main-run results/rerun-clean '<commands>'"
+ ],
+ "original_dir": "results/main-run",
+ "rerun_dir": "results/rerun-clean",
+ "compared": [
+  "entity_only-seed0.arm",
+  "entity_only-seed0.seed",
+  "entity_only-seed0.lambda",
+  "entity_only-seed0.rank",
+  "entity_only-seed0.lr",
+  "entity_only-seed0.epochs",
+  "entity_only-seed0.batch_size",
+  "entity_only-seed0.reg",
+  "entity_only-seed0.queries",
+  "entity_only-seed0.entity.mrr",
+  "entity_only-seed1.arm",
+  "entity_only-seed1.seed",
+  "entity_only-seed1.lambda",
+  "entity_only-seed1.rank",
+  "entity_only-seed1.lr",
+  "entity_only-seed1.epochs",
+  "entity_only-seed1.batch_size",
+  "entity_only-seed1.reg",
+  "entity_only-seed1.queries",
+  "entity_only-seed1.entity.mrr",
+  "entity_only-seed2.arm",
+  "entity_only-seed2.seed",
+  "entity_only-seed2.lambda",
+  "entity_only-seed2.rank",
+  "entity_only-seed2.lr",
+  "entity_only-seed2.epochs",
+  "entity_only-seed2.batch_size",
+  "entity_only-seed2.reg",
+  "entity_only-seed2.queries",
+  "entity_only-seed2.entity.mrr",
+  "with_rp-seed0.arm",
+  "with_rp-seed0.seed",
+  "with_rp-seed0.lambda",
+  "with_rp-seed0.rank",
+  "with_rp-seed0.lr",
+  "with_rp-seed0.epochs",
+  "with_rp-seed0.batch_size",
+  "with_rp-seed0.reg",
+  "with_rp-seed0.queries",
+  "with_rp-seed0.entity.mrr",
+  "with_rp-seed1.arm",
+  "with_rp-seed1.seed",
+  "with_rp-seed1.lambda",
+  "with_rp-seed1.rank",
+  "with_rp-seed1.lr",
+  "with_rp-seed1.epochs",
+  "with_rp-seed1.batch_size",
+  "with_rp-seed1.reg",
+  "with_rp-seed1.queries",
+  "with_rp-seed1.entity.mrr",
+  "with_rp-seed2.arm",
+  "with_rp-seed2.seed",
+  "with_rp-seed2.lambda",
+  "with_rp-seed2.rank",
+  "with_rp-seed2.lr",
+  "with_rp-seed2.epochs",
+  "with_rp-seed2.batch_size",
+  "with_rp-seed2.reg",
+  "with_rp-seed2.queries",
+  "with_rp-seed2.entity.mrr",
+  "primary.mean_paired_rr_difference"
+ ],
+ "excluded_fields": [
+  "train_seconds",
+  "progress.jsonl seconds"
+ ],
+ "tolerances": {
+  "entity.mrr per arm-seed": 0.002,
+  "primary mean paired difference": 0.002,
+  "arm, seed, lambda, config, queries": "exact"
+ },
+ "primary": {
+  "original": -0.007577550854311946,
+  "rerun": -0.007577550854311946
+ },
+ "per_arm_seed_mrr": {
+  "entity_only-seed0": {
+   "original": 0.955484254080708,
+   "rerun": 0.955484254080708
+  },
+  "entity_only-seed1": {
+   "original": 0.9558505125648211,
+   "rerun": 0.9558505125648211
+  },
+  "entity_only-seed2": {
+   "original": 0.9551175606205864,
+   "rerun": 0.9551175606205864
+  },
+  "with_rp-seed0": {
+   "original": 0.9469089889609508,
+   "rerun": 0.9469089889609508
+  },
+  "with_rp-seed1": {
+   "original": 0.9480367648824533,
+   "rerun": 0.9480367648824533
+  },
+  "with_rp-seed2": {
+   "original": 0.9487739208597756,
+   "rerun": 0.9487739208597756
+  }
+ },
+ "identical_ranks_of_1322": {
+  "entity_only-seed0": 1322,
+  "entity_only-seed1": 1322,
+  "entity_only-seed2": 1322,
+  "with_rp-seed0": 1322,
+  "with_rp-seed1": 1322,
+  "with_rp-seed2": 1322
+ },
+ "matched": true,
+ "differences": []
+}

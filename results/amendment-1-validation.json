@@ -1,0 +1,495 @@
+{
+ "validator": "validate/validate_main_run.py",
+ "inputs": {
+  "results/main-run/analysis.json": "a18788e3158f0d954456e5ad00775bca102b18a36e2dfc6d28ed6549f46d8d66",
+  "results/main-run/entity_only-seed0.json": "e6857b4afe8efbedeafb7194a8cee7758c201be93c7b6bb2d6aa4992780bc203",
+  "results/main-run/entity_only-seed1.json": "f23238c10511c629025529284f443b9f2f9ec1e1ad3e5df761f8fff3f89b0f83",
+  "results/main-run/entity_only-seed2.json": "f5323cfbd3739ecab39c42bdad6963d5ec3a77c600d8e8751ec73b0f1299d33d",
+  "results/main-run/progress.jsonl": "92c218f3a6820c926c22e5be27b0121c94b07ff21ce17f2b8813533b3651d4d9",
+  "results/main-run/with_rp-seed0.json": "bd1c7d7c1a874789c7ed90c80eead3f9ffce60a86f31712379a65d42f0253905",
+  "results/main-run/with_rp-seed1.json": "1ca29321ba73ed14943c56277304cf9773179e3f7e25c81ede470f46dd58e38f",
+  "results/main-run/with_rp-seed2.json": "bf06e089bf51ed304fca3f79b0dea9317e06b7edf00ecdc048689a9603a633f7",
+  "results/amendment-1/analysis.json": "2aaedaebe0cae4a5071088a66935bb81424a945380d5dd6b6339b2c151b0dc2a",
+  "cache/datasets/umls-villmow/train.txt": "30202640f8b26be8ba2323361ec8831e9e6882396138ae5ca3bef326e7fb6ded",
+  "cache/datasets/umls-villmow/valid.txt": "4cba113f49a7ae9bd1e43f659649b03486ac66642168f67b41e434d9e133f92d",
+  "cache/datasets/umls-villmow/test.txt": "3d9e6e8722cfbb7b3eb8aa5b77eff3eeda1d86d3b968fe0a0b95c641e1c9c6e4"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "six arm-seed records present",
+   "ok": true,
+   "detail": "6 of 6"
+  },
+  {
+   "name": "entity_only-seed0: arm and seed labels match file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed0: lambda matches arm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed0: config matches protocol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed0: 1322 queries, ranks and relation ranks",
+   "ok": true,
+   "detail": "1322/1322/1322"
+  },
+  {
+   "name": "entity_only-seed0: query list equals test split plus reciprocals in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed0: entity ranks are integers in 1..135",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed0: relation ranks are integers in 1..92",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed0: stored entity metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.955484 vs 0.955484254080708"
+  },
+  {
+   "name": "entity_only-seed0: stored relation metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.423003 vs 0.4230031252583055"
+  },
+  {
+   "name": "entity_only-seed1: arm and seed labels match file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed1: lambda matches arm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed1: config matches protocol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed1: 1322 queries, ranks and relation ranks",
+   "ok": true,
+   "detail": "1322/1322/1322"
+  },
+  {
+   "name": "entity_only-seed1: query list equals test split plus reciprocals in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed1: entity ranks are integers in 1..135",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed1: relation ranks are integers in 1..92",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed1: stored entity metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.955851 vs 0.9558505125648209"
+  },
+  {
+   "name": "entity_only-seed1: stored relation metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.441145 vs 0.4411450635679799"
+  },
+  {
+   "name": "entity_only-seed2: arm and seed labels match file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed2: lambda matches arm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed2: config matches protocol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed2: 1322 queries, ranks and relation ranks",
+   "ok": true,
+   "detail": "1322/1322/1322"
+  },
+  {
+   "name": "entity_only-seed2: query list equals test split plus reciprocals in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed2: entity ranks are integers in 1..135",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed2: relation ranks are integers in 1..92",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "entity_only-seed2: stored entity metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.955118 vs 0.9551175606205863"
+  },
+  {
+   "name": "entity_only-seed2: stored relation metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.433100 vs 0.43310037907809595"
+  },
+  {
+   "name": "with_rp-seed0: arm and seed labels match file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed0: lambda matches arm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed0: config matches protocol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed0: 1322 queries, ranks and relation ranks",
+   "ok": true,
+   "detail": "1322/1322/1322"
+  },
+  {
+   "name": "with_rp-seed0: query list equals test split plus reciprocals in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed0: entity ranks are integers in 1..135",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed0: relation ranks are integers in 1..92",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed0: stored entity metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.946909 vs 0.9469089889609509"
+  },
+  {
+   "name": "with_rp-seed0: stored relation metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.529925 vs 0.5299252185377437"
+  },
+  {
+   "name": "with_rp-seed1: arm and seed labels match file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed1: lambda matches arm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed1: config matches protocol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed1: 1322 queries, ranks and relation ranks",
+   "ok": true,
+   "detail": "1322/1322/1322"
+  },
+  {
+   "name": "with_rp-seed1: query list equals test split plus reciprocals in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed1: entity ranks are integers in 1..135",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed1: relation ranks are integers in 1..92",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed1: stored entity metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.948037 vs 0.9480367648824531"
+  },
+  {
+   "name": "with_rp-seed1: stored relation metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.530883 vs 0.5308826629572708"
+  },
+  {
+   "name": "with_rp-seed2: arm and seed labels match file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed2: lambda matches arm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed2: config matches protocol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed2: 1322 queries, ranks and relation ranks",
+   "ok": true,
+   "detail": "1322/1322/1322"
+  },
+  {
+   "name": "with_rp-seed2: query list equals test split plus reciprocals in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed2: entity ranks are integers in 1..135",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed2: relation ranks are integers in 1..92",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "with_rp-seed2: stored entity metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.948774 vs 0.9487739208597756"
+  },
+  {
+   "name": "with_rp-seed2: stored relation metrics recompute from ranks",
+   "ok": true,
+   "detail": "mrr 0.529910 vs 0.5299104057193442"
+  },
+  {
+   "name": "analysis n_queries is 1322",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary endpoint recomputes",
+   "ok": true,
+   "detail": "-0.007578 vs -0.007577550854311944"
+  },
+  {
+   "name": "discordant count recomputes",
+   "ok": true,
+   "detail": "169 vs 169; exact ties with reordered per-seed ranks: [3, 74, 196, 236, 343, 348, 364, 418, 544, 693, 1222, 1258]"
+  },
+  {
+   "name": "rp_better and rp_worse counts recompute",
+   "ok": true,
+   "detail": "59/110"
+  },
+  {
+   "name": "identity: better + worse + equal = 1322",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "relation MRR per arm recomputes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism flag recomputes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bootstrap CI recomputes within 0.001",
+   "ok": true,
+   "detail": "-0.01243, -0.00281 vs [-0.012300898423468763, -0.0028134672858956098]"
+  },
+  {
+   "name": "CI brackets the mean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verdict recomputes under protocol rules",
+   "ok": true,
+   "detail": "rp_worse"
+  },
+  {
+   "name": "discordant floor of 50 met",
+   "ok": true,
+   "detail": "169"
+  },
+  {
+   "name": "progress.jsonl: 100 epochs per arm-seed, finite loss",
+   "ok": true,
+   "detail": "600 rows"
+  },
+  {
+   "name": "dataset train.txt sha256 matches FEASIBILITY.md",
+   "ok": true,
+   "detail": "30202640f8b26be8ba2323361ec8831e9e6882396138ae5ca3bef326e7fb6ded"
+  },
+  {
+   "name": "dataset valid.txt sha256 matches FEASIBILITY.md",
+   "ok": true,
+   "detail": "4cba113f49a7ae9bd1e43f659649b03486ac66642168f67b41e434d9e133f92d"
+  },
+  {
+   "name": "dataset test.txt sha256 matches FEASIBILITY.md",
+   "ok": true,
+   "detail": "3d9e6e8722cfbb7b3eb8aa5b77eff3eeda1d86d3b968fe0a0b95c641e1c9c6e4"
+  },
+  {
+   "name": "vocabulary is 135 entities and 46 relations",
+   "ok": true,
+   "detail": "135, 46"
+  },
+  {
+   "name": "split sizes 5216 / 652 / 661",
+   "ok": true
+  },
+  {
+   "name": "no test triple appears in train",
+   "ok": true,
+   "detail": "0 of 661 overlap"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two query rows in one file",
+   "rejected": true,
+   "failed_checks": [
+    "with_rp-seed1: query list equals test split plus reciprocals in order"
+   ]
+  },
+  {
+   "name": "change one entity rank",
+   "rejected": true,
+   "failed_checks": [
+    "with_rp-seed0: stored entity metrics recompute from ranks"
+   ]
+  },
+  {
+   "name": "change one rank and patch its summary",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputes",
+    "discordant count recomputes",
+    "rp_better and rp_worse counts recompute"
+   ]
+  },
+  {
+   "name": "drop the last query from every file",
+   "rejected": true,
+   "failed_checks": [
+    "entity_only-seed0: 1322 queries, ranks and relation ranks",
+    "entity_only-seed0: query list equals test split plus reciprocals in order",
+    "entity_only-seed0: stored entity metrics recompute from ranks",
+    "entity_only-seed0: stored relation metrics recompute from ranks"
+   ]
+  },
+  {
+   "name": "replace one query triple",
+   "rejected": true,
+   "failed_checks": [
+    "entity_only-seed0: query list equals test split plus reciprocals in order"
+   ]
+  },
+  {
+   "name": "swap arm labels for seed 0",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputes",
+    "discordant count recomputes",
+    "rp_better and rp_worse counts recompute",
+    "relation MRR per arm recomputes"
+   ]
+  },
+  {
+   "name": "edit the verdict",
+   "rejected": true,
+   "failed_checks": [
+    "verdict recomputes under protocol rules"
+   ]
+  },
+  {
+   "name": "shift the stored primary endpoint by 0.002",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputes"
+   ]
+  },
+  {
+   "name": "drop one progress row",
+   "rejected": true,
+   "failed_checks": [
+    "progress.jsonl: 100 epochs per arm-seed, finite loss"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.007577550854311946,
+  "ci95": [
+   -0.01243017402330923,
+   -0.002811371526192378
+  ],
+  "discordant": 169,
+  "rp_better_queries": 59,
+  "rp_worse_queries": 110,
+  "relation_mrr": {
+   "entity_only": 0.4324161893014604,
+   "with_rp": 0.5302394290714528
+  },
+  "mechanism_ok": true,
+  "verdict": "rp_worse",
+  "per_arm_seed_test_mrr": {
+   "entity_only-seed0": 0.955484254080708,
+   "entity_only-seed1": 0.9558505125648211,
+   "entity_only-seed2": 0.9551175606205864,
+   "with_rp-seed0": 0.9469089889609508,
+   "with_rp-seed1": 0.9480367648824533,
+   "with_rp-seed2": 0.9487739208597756
+  },
+  "float_residue_queries": [
+   3,
+   74,
+   196,
+   236,
+   343,
+   348,
+   364,
+   418,
+   544,
+   693,
+   1222,
+   1258
+  ]
+ }
+}

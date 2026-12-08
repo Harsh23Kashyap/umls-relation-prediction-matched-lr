@@ -1,0 +1,19 @@
+{
+ "n_queries": 1322,
+ "mean_diff": -0.007577550854311944,
+ "ci95": [
+  -0.012300898423468763,
+  -0.0028134672858956098
+ ],
+ "discordant": 169,
+ "rp_better_queries": 59,
+ "rp_worse_queries": 110,
+ "relation_mrr": {
+  "entity_only": 0.4324161893014605,
+  "with_rp": 0.5302394290714528
+ },
+ "mechanism_ok": true,
+ "verdict": "rp_worse",
+ "amendment": "AMENDMENT-1.md",
+ "source_run": "./results/main-run"
+}

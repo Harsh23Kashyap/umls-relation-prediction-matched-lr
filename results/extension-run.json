@@ -1,0 +1,30 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- <integrity.run_with_receipt> environment/.venv/bin/python scripts/run_main.py, then environment/.venv/bin/python scripts/analyze.py results/main-run (receipts results/receipts/main-run.json.gz and main-run-analysis.json.gz)",
+ "started": "2026-12-05T23:06:30+05:30",
+ "finished": "2026-12-05T23:10:53+05:30",
+ "exit_code": 0,
+ "outputs": [
+  "results/main-run/analysis.json",
+  "results/main-run/entity_only-seed0.json",
+  "results/main-run/entity_only-seed1.json",
+  "results/main-run/entity_only-seed2.json",
+  "results/main-run/progress.jsonl",
+  "results/main-run/with_rp-seed0.json",
+  "results/main-run/with_rp-seed1.json",
+  "results/main-run/with_rp-seed2.json"
+ ],
+ "receipts": 2,
+ "primary": {
+  "endpoint": "mean per-query RR difference, with_rp minus entity_only, seed-averaged, 1322 test queries",
+  "mean_diff": -0.00758,
+  "ci95": [
+   -0.0123,
+   -0.00281
+  ],
+  "target": 0.011,
+  "target_met": false,
+  "verdict": "rp_worse",
+  "mechanism_ok": true
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "slug": "umls-relation-prediction-matched-lr",
+ "institution": "University of Edinburgh",
+ "area": "knowledge base completion: auxiliary objectives",
+ "accent": "#882200",
+ "type_pairing": "Superclarendon headings / Charter text / Menlo figures",
+ "archetype": "specimen-drawer split: question and verdict beside a query tray",
+ "signature": "paired rank ladder per test query across 3 seeds"
+}

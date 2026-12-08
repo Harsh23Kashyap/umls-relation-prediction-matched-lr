@@ -1,0 +1,80 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "umls-rp-tray"
+ ],
+ "steps": [
+  {
+   "name": "choose queries that favour relation prediction",
+   "actions": [
+    {
+     "click": "input[name=side][value=rp]"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#result",
+      "favours relation prediction"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "choose tied queries",
+   "actions": [
+    {
+     "click": "input[name=side][value=tie]"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#result",
+      "tied between arms"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open methods and limits",
+   "actions": [
+    {
+     "click": "details summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "details[open] p"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "colorSchemes": [
+  "dark"
+ ],
+ "minTabStops": 5
+}
