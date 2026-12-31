@@ -70,7 +70,7 @@ function render(data: Site): void {
     </div>
   </div>
   <aside class="tray slip" aria-labelledby="tray-title">
-    <h2 id="tray-title">Query tray: one real test query, both arms, ${v("C1", "3")} seeds</h2>
+    <h2 id="tray-title">Compare both objectives on one test query across ${v("C1", "3")} seeds</h2>
     <fieldset class="filters">
       <legend>Show queries that</legend>
       <label><input type="radio" name="side" value="control"> favour the control (${v("C2", "110")})</label>
@@ -85,7 +85,7 @@ function render(data: Site): void {
       <button id="pause" type="button">Pause</button>
       <span id="playstate" class="muted">paused</span>
     </div>
-    <button id="export" type="button" class="primary">Save case card (JSON)</button>
+    <button id="export" type="button" class="primary">Download this query (JSON)</button>
     <p class="muted small">The card carries the data hash and claim ids; <code>tools/check_export.py</code> checks it against the shipped data.</p>
   </aside>
 </section>
