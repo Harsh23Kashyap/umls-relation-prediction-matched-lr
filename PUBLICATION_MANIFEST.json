@@ -13,7 +13,7 @@
   "LICENSE": "bd954687179fe6089d2bfb70b961e257a5e3d08c612a74b4238340996846700b",
   "MANIFEST.sha256": "0bd3680c91801a1046b7ab988f8afe378c43942efd9b9f2f5e7a37f4056cf29a",
   "PROTOCOL.md": "fe8aaee1ac4d7aaa2e3a5824cb891782bd43e0697c772193cac19a12a12f0ad7",
-  "PUBLICATION_SCOPE.md": "367d2ba2e1353ff44cc18ccf2b057e39fd8ec887ad4f0bd4b45950867d4143fe",
+  "PUBLICATION_SCOPE.md": "91bd133da3497816a7cfebf742d57fcbeca7ec488c43e134640e02b6b3f80c96",
   "README.md": "72e1478f8b56cba53cacca9251c389860e0447645569b09ee149f94681ace042",
   "READ_COVERAGE.json": "d5541dc965ffe1242e993e933727667fdc94f4f8a31e1f3f6e6b1a71319854b6",
   "SELECTION.md": "87f2d826a7da98f90547a3133d3ef63b30f16afe4a5feda3a56217c7f10a169a",
@@ -84,7 +84,7 @@
   "website/UI-SPEC.md": "f2df7833d4e6b368b75dc961ed38e68ac106bc553bb2668498f4b3ea1f062696",
   "website/UNSLOP_REVIEW.md": "505500d5adb98f23002fab1a0982b84ba60ce1b4ddd9be560eb89a9707946af4",
   "website/build/check_projection.py": "4c53c9eff3bde4f32df416dcf3747022181b8f039fb15119593ab606aa304f2a",
-  "website/build/project_data.py": "01b798647d86dfa108955cc2a04b2b09080db4959e83795bbdee4d94f15e2a9c",
+  "website/build/project_data.py": "c9a4e71276570053577cddb3846945e6118caa0c9e4b5ca9110836a0a36526ff",
   "website/design-entry.json": "bc0fc7f7a6cee004b0860ed93b41ae44ba2a5ceb1d045f094ff07ba9e1358c04",
   "website/dist/404.html": "70df2361d888e96006e60dd530cbb463090b1f88f3c6a341843a2f0b29c94fb2",
   "website/dist/assets/main-BjhJOZZX.css": "efeda4555141f7644613a47b110def44560b151d833dfdc217e0241b045b8a38",
@@ -106,5 +106,6 @@
   "website/src/site.css": "69668da353effa284934ecc00b2501a543a870bbe372989bff7101fc262d2948",
   "website/tools/check_export.py": "70324d85a98678a09f78e392ccfed9b3257be96489e8702ca27561f30a7c9d1f",
   "website/tsconfig.json": "24d472718df07f65d8cbebe7ea2462276ec309992bf73570b922a7dbab8576d9",
-  "website/vite.config.ts": "1b9b45f1d4f34b01959aae1a3e6251ccc27cda4a31690a8ec45362c7630859c9"
+  "website/vite.config.ts": "1b9b45f1d4f34b01959aae1a3e6251ccc27cda4a31690a8ec45362c7630859c9",
+  "release/public-analysis-validation.json": "7dbef937fa63dae68f9c35d31704c9018eba650dc1f1534827dec06d76394756"
 }

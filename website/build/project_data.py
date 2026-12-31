@@ -30,6 +30,25 @@ def governing_validations():
     return names
 
 
+def validation_record(name):
+    with open(os.path.join(PKG, "results", name)) as source:
+        record = json.load(source)
+    public_proof = os.path.join(PKG, "release", "public-analysis-validation.json")
+    if name != "amendment-1-validation.json" or not os.path.isfile(public_proof):
+        return record
+
+    # Publication cleaned local path strings. Keep the original proof and require
+    # the fresh public proof to match it in every field except that input's digest.
+    analysis = "results/amendment-1/analysis.json"
+    with open(public_proof) as source:
+        public_record = json.load(source)
+    expected_inputs = {**record["inputs"], analysis: sha256(resolve(analysis))}
+    assert public_record == {**record, "inputs": expected_inputs}, (
+        "Public validation differs from the original beyond the analysis digest"
+    )
+    return public_record
+
+
 def load_names():
     rows = {}
     for split in ("train", "valid", "test"):
@@ -42,7 +61,7 @@ def load_names():
 
 def build():
     for name in governing_validations():
-        rec = json.load(open(os.path.join(PKG, "results", name)))
+        rec = validation_record(name)
         assert rec["passed"] is True, f"{name} did not pass"
         for rel, digest in rec["inputs"].items():
             assert sha256(resolve(rel)) == digest, f"{rel} changed after {name}"
