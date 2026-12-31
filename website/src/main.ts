@@ -59,7 +59,7 @@ function render(data: Site): void {
 <section class="hero" aria-labelledby="question">
   <div class="hero-text">
     <p class="kicker">AKBC 2021 paper, rechecked on the UMLS benchmark</p>
-    <h1 id="question">Does adding a relation-prediction term help a ComplEx model rank the right UMLS concept?</h1>
+    <h1 id="question">At a matched learning rate, the extra loss lowered test MRR</h1>
     <div class="slip">
       <h2>Paper's setting: learning rate tuned per arm, batch ${v("C5", "10")}, up to ${v("C5", "400")} epochs</h2>
       <p>The paper reports that the extra term raises UMLS filtered test MRR by <strong>${v("C5", "+0.011")}</strong>: ${v("C5", "0.971")} with relation prediction against ${v("C5", "0.960")} without.</p>

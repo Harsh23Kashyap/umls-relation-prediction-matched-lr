@@ -1,5 +1,7 @@
 # Relation prediction at a matched learning rate on UMLS
 
+[Open the interactive study](https://harsh23kashyap.github.io/umls-relation-prediction-matched-lr/)
+
 A small study of one result in Chen, Minervini, Riedel and Stenetorp, "Relation Prediction as an Auxiliary Training Objective for Improving Multi-Relational Graph Representations" (AKBC 2021, https://arxiv.org/abs/2110.02834v1). The paper adds a relation-prediction (RP) term to the knowledge-base completion loss and reports, in Table 2, that it raises ComplEx test MRR on UMLS from 0.960 to 0.971.
 
 ## Question
